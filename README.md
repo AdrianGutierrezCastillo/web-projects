@@ -29,4 +29,3 @@ Las tecnologías utilizadas pueden incluir:
 - Express
 - MySQL
 - Git & GitHub
-- Y otras herramientas y frameworks según el proyecto.
