@@ -25,7 +25,6 @@ Las tecnologías utilizadas pueden incluir:
 - HTML5
 - CSS3
 - JavaScript
-- React
 - Node.js
 - Express
 - MySQL
